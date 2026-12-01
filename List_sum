@@ -1,0 +1,7 @@
+arr=[[1,2],[3,4]]
+sum=0
+for each in arr:
+   for each2 in each:
+       print(each2)
+       sum=sum+each2
+print(sum)
